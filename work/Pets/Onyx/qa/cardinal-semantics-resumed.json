@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "directions": {
+    "000": {
+      "verdict": "pass",
+      "evidence": "Raised muzzle above cheeks, visible underside jaw and throat: clearly up at native size."
+    },
+    "090": {
+      "verdict": "pass",
+      "evidence": "Long muzzle and nose to screen-right of eye and neck."
+    },
+    "180": {
+      "verdict": "pass",
+      "evidence": "Bowed skull with nose pointing down toward chest."
+    },
+    "270": {
+      "verdict": "pass",
+      "evidence": "Long muzzle and nose to screen-left of eye and neck."
+    }
+  }
+}

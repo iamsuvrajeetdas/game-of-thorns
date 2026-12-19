@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#00FFFF",
+    "rgb": [
+      0,
+      255,
+      255
+    ],
+    "threshold": 96.0
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/idle/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/idle/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/idle/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/idle/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/idle/04.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/idle/05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running-right",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-right/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-right/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-right/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-right/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-right/04.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-right/05.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-right/06.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-right/07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running-left",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-left/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-left/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-left/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-left/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-left/04.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-left/05.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-left/06.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running-left/07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "waving",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waving/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waving/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waving/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waving/03.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "jumping",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/jumping/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/jumping/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/jumping/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/jumping/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/jumping/04.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "failed",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/failed/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/failed/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/failed/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/failed/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/failed/04.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/failed/05.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/failed/06.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/failed/07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "waiting",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waiting/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waiting/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waiting/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waiting/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waiting/04.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/waiting/05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running/04.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/running/05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "review",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/review/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/review/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/review/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/review/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/review/04.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/frames-original/review/05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

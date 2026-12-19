@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "directions": {
+    "000": {
+      "verdict": "pass",
+      "evidence": "Muzzle lifts above eye and jaw; throat underside exposed, predominantly upward despite three-quarter yaw."
+    },
+    "090": {
+      "verdict": "pass",
+      "evidence": "Nose projects horizontally to screen right of eye and neck."
+    },
+    "180": {
+      "verdict": "pass",
+      "evidence": "Top skull and horns visible; nose ends below cheeks toward chest and forefeet."
+    },
+    "270": {
+      "verdict": "pass",
+      "evidence": "Nose projects horizontally to screen left of near eye and neck."
+    }
+  }
+}

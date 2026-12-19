@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#00FFFF",
+    "rgb": [
+      0,
+      255,
+      255
+    ],
+    "threshold": 96.0
+  },
+  "rows": [
+    {
+      "state": "waiting",
+      "frames": [
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/waiting/frames/waiting/00.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/waiting/frames/waiting/01.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/waiting/frames/waiting/02.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/waiting/frames/waiting/03.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/waiting/frames/waiting/04.png",
+        "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/waiting/frames/waiting/05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "reviewer": "independent gait_visual agent",
+  "wing_wave": "Feet and seated body anchored while wing opens and closes.",
+  "jump": "Leaves ground visibly, preserves body scale, lands at original baseline; idle transitions coherent.",
+  "gait": "Correct left and right facing with alternating steps; mirror preserves cadence.",
+  "states": "Failure, waiting, active work and review readable and distinct.",
+  "limitations": [
+    "Active work and review share head motions, distinguished by claw taps.",
+    "Cyan edge fringe must be removed by final prescribed despill."
+  ]
+}

@@ -1,0 +1,7 @@
+Create one clean full-body reference sprite for ChatGPT pet Onyx.
+
+Pet identity: Adapt the supplied dark Game of Thrones style dragon into a compact full-body desktop companion. Preserve black armored scales, swept horns, red-orange eyes, burgundy wing membranes, long neck and curled tail. Four legs and two folded wings as in reference. Fierce regal dragon, not a smiling baby. Front three-quarter resting body for idle and look poses. Keep wings folded closely and tail curled into the body silhouette. No rocks, scenery, flame, smoke, glow or props. Symmetric markings and neutral symmetric lighting allow horizontal mirroring..
+Style: Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `painterly`: Painterly mascot with simplified brush texture, readable forms, stable palette, and enough edge clarity for clean extraction. User style notes: Refined simplified fantasy creature rendering with readable charcoal highlights, dark red wings and clearly readable ember eyes. Large readable head and short compact body, preserve fierce expression..
+
+
+Place a single centered pose on a perfectly flat pure cyan #00FFFF chroma-key background. Keep the full pet visible, compact, readable at 192x208, and easy to animate. Preserve approved reference identity cues. No scenery, text, borders, checkerboard transparency, shadows, glows, detached effects, or extra props. Keep #00FFFF and close colors out of the pet, props, highlights, and effects.

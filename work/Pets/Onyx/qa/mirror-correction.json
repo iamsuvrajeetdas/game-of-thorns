@@ -1,0 +1,14 @@
+{
+  "method": "mirror-approved-extracted-frames-in-place",
+  "reason": "Bundled strip mirror assumed equal source slots and clipped the unevenly spaced source poses; used approved component-extracted 192x208 frames instead. Every complete frame mirrored independently preserving temporal order.",
+  "sources": [
+    "work/Pets/Onyx/qa/rows/running-right/frames/running-right/00.png",
+    "work/Pets/Onyx/qa/rows/running-right/frames/running-right/01.png",
+    "work/Pets/Onyx/qa/rows/running-right/frames/running-right/02.png",
+    "work/Pets/Onyx/qa/rows/running-right/frames/running-right/03.png",
+    "work/Pets/Onyx/qa/rows/running-right/frames/running-right/04.png",
+    "work/Pets/Onyx/qa/rows/running-right/frames/running-right/05.png",
+    "work/Pets/Onyx/qa/rows/running-right/frames/running-right/06.png",
+    "work/Pets/Onyx/qa/rows/running-right/frames/running-right/07.png"
+  ]
+}

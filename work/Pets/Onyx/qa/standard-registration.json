@@ -1,0 +1,77 @@
+{
+  "method": "shared similarity transform per generated row, common 203px baseline, 157px resting-height target; jumping preserves airborne displacement; left gait mirrors final right frames",
+  "rows": [
+    {
+      "state": "idle",
+      "shared_row_scale": 0.8177083333333334,
+      "source_ground": 202,
+      "target_ground": 203,
+      "first_height_before": 192,
+      "first_height_target": 157
+    },
+    {
+      "state": "running-right",
+      "shared_row_scale": 0.9631901840490797,
+      "source_ground": 185,
+      "target_ground": 203,
+      "first_height_before": 163,
+      "first_height_target": 157
+    },
+    {
+      "state": "running-left",
+      "shared_row_scale": 0.9874213836477987,
+      "source_ground": 183,
+      "target_ground": 203,
+      "first_height_before": 159,
+      "first_height_target": 157
+    },
+    {
+      "state": "waving",
+      "shared_row_scale": 0.8532608695652174,
+      "source_ground": 199,
+      "target_ground": 203,
+      "first_height_before": 184,
+      "first_height_target": 157
+    },
+    {
+      "state": "jumping",
+      "shared_row_scale": 1.0,
+      "source_ground": 202,
+      "target_ground": 203,
+      "first_height_before": 134,
+      "first_height_target": 134
+    },
+    {
+      "state": "failed",
+      "shared_row_scale": 0.8051282051282052,
+      "source_ground": 202,
+      "target_ground": 203,
+      "first_height_before": 195,
+      "first_height_target": 157
+    },
+    {
+      "state": "waiting",
+      "shared_row_scale": 0.8134715025906736,
+      "source_ground": 202,
+      "target_ground": 203,
+      "first_height_before": 193,
+      "first_height_target": 157
+    },
+    {
+      "state": "running",
+      "shared_row_scale": 0.8010204081632653,
+      "source_ground": 202,
+      "target_ground": 203,
+      "first_height_before": 196,
+      "first_height_target": 157
+    },
+    {
+      "state": "review",
+      "shared_row_scale": 0.8010204081632653,
+      "source_ground": 202,
+      "target_ground": 203,
+      "first_height_before": 196,
+      "first_height_target": 157
+    }
+  ]
+}

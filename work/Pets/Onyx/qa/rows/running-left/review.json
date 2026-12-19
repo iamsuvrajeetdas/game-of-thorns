@@ -1,0 +1,142 @@
+{
+  "ok": true,
+  "frames_root": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames",
+  "states": [
+    "running-left"
+  ],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames/running-left/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15091,
+          "bbox": [
+            8,
+            23,
+            184,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 211
+        },
+        {
+          "index": 1,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames/running-left/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14109,
+          "bbox": [
+            14,
+            26,
+            177,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 196
+        },
+        {
+          "index": 2,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames/running-left/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13289,
+          "bbox": [
+            18,
+            26,
+            174,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 206
+        },
+        {
+          "index": 3,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames/running-left/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13209,
+          "bbox": [
+            17,
+            26,
+            175,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 204
+        },
+        {
+          "index": 4,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames/running-left/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14143,
+          "bbox": [
+            9,
+            27,
+            184,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 221
+        },
+        {
+          "index": 5,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames/running-left/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13318,
+          "bbox": [
+            17,
+            26,
+            175,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 214
+        },
+        {
+          "index": 6,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames/running-left/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13228,
+          "bbox": [
+            15,
+            27,
+            176,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 199
+        },
+        {
+          "index": 7,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running-left/frames/running-left/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12950,
+          "bbox": [
+            19,
+            27,
+            173,
+            184
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 193
+        }
+      ]
+    }
+  ]
+}

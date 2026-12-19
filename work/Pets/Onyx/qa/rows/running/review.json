@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "frames_root": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running/frames",
+  "states": [
+    "running"
+  ],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running/frames/running/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18669,
+          "bbox": [
+            28,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 138
+        },
+        {
+          "index": 1,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running/frames/running/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17514,
+          "bbox": [
+            29,
+            14,
+            162,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 139
+        },
+        {
+          "index": 2,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running/frames/running/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18379,
+          "bbox": [
+            28,
+            5,
+            164,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 166
+        },
+        {
+          "index": 3,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running/frames/running/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17872,
+          "bbox": [
+            30,
+            14,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 147
+        },
+        {
+          "index": 4,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running/frames/running/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17788,
+          "bbox": [
+            30,
+            14,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 166
+        },
+        {
+          "index": 5,
+          "file": "/Users/suvrajeet/Documents/Codex/2026-10-17/this-needs-to-a-gameof-thorns/work/Pets/Onyx/qa/rows/running/frames/running/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18337,
+          "bbox": [
+            28,
+            6,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 162
+        }
+      ]
+    }
+  ]
+}
